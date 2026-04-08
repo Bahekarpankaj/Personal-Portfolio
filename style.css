@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    width: 250px;
+    height: 100vh;
+    background: #e0e0e0;
+    padding: 30px;
+    transition: transform 0.3s ease;
+    z-index: 10;
+}
+
+.sidebarGo {
+    transform: translateX(-250px);
+}
+
+.sidebar ul li {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+/* MAIN */
+.main {
+    margin-left: 250px;
+    padding: 40px;
+}
+
+/* HAMBURGER */
+.hamburger {
+    font-size: 25px;
+    cursor: pointer;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 20;
+}
+
+/* CONTENT */
+.infoContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90vh;
+    margin-left: 176px;
+}
+
+/* TEXT */
+.devInfo {
+    max-width: 500px;
+    margin-left: 176px;
+}
+
+.hello {
+    font-size: 50px;
+}
+
+.name {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.about {
+    font-size: 18px;
+}
+
+.moreabout {
+    margin-top: 10px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons button {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    background: dodgerblue;
+    color: white;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background: white;
+    color: dodgerblue;
+    border: 1px solid dodgerblue;
+}
+
+/* IMAGE */
+.devPic img {
+    height: 300px;
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .main {
+        margin-left: 0;
+    }
+
+    .infoContainer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .devPic img {
+        margin-top: 20px;
+        height: 200px;
+    }
+
+    .sidebar {
+        transform: translateX(-250px);
+    }
+
+    .sidebar.active {
+        transform: translateX(0);
+    }
+}
+
+
+/* Hamburger container */
+.hamburger {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+/* Menu icon (☰) */
+.ham {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Reject icon (❌) */
+.reject {
+    font-size: 25px;
+    cursor: pointer;
+    display: none; /* initially hidden */
+}
+
+
+
+.sidebar {
+    position: absolute;
+    left: -11px;  /* hidden by default */
+    transition: all 0.3s ease;
+}
+
+.sidebarGo {
+    left: 0;  /* show sidebar */
+}
